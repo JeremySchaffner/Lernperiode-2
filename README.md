@@ -111,3 +111,16 @@ Ich denke die neuen Bildschirme haben mir sehr geholfen bei der Konzentration un
 
 ### Tagesreflexion 13.11.2026
 Ich bin heute ein wenig enteuscht von mir, da ich meine Ziele nicht erreicht habe, und auch beim Modul nicht gut vorangekommen bin.
+
+
+Lernperioden Planung 27.11.2026
+[X] Modul 320
+[X] Projekt Encryption fertig stellen
+[X] Projekt Dokumentation Fertigstellen
+[X]Unity Animation & Lauf funktion erstellen
+[X] unity world map
+
+Tagesreflexion 27.11.2026
+Ich konnte ein wenig am modul arbeiten, das projekt fertig abschliessen und auch die Dokuemnation fertigstellen. 
+Unity hat am anfang auch gut funktioniert, jedoch nachdem ich es neu gestarted habe haben sich die Files korupiert und ich konnte das projekt neu starten.
+
