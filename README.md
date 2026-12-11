@@ -130,3 +130,9 @@ Lernperioden Planung 04.11.2026
 
 Tagesreflexion 27.11.2026
 Heute konnte ich recht viel an meinen Modulen weiterarbeiten, auserdem habe ich einen Bug und mehrere Texture/Animations glitche in Tadeasch seinem Sunvale gefunden (Z.B Schwimm Animation 1 Meter über dem Wasser, oder das man sich durch Wände teleportieren kann. Leider hatte ich keine Zeit mehr an dem Unity Spiel zu arbeiten.
+
+
+Lernperioden Planung 11.11.2026
+[] Lernen für Modul 162 Prüfung
+[] Arbeiten an Modul 162 OBA Abgabe
+[] Unity Spiel machen
