@@ -133,6 +133,6 @@ Heute konnte ich recht viel an meinen Modulen weiterarbeiten, auserdem habe ich 
 
 
 Lernperioden Planung 11.11.2026
-[] Lernen für Modul 162 Prüfung
-[] Arbeiten an Modul 162 OBA Abgabe
-[] Unity Spiel machen
+- \[ ] Lernen für Modul 162 Prüfung
+- \[ ] Arbeiten an Modul 162 OBA Abgabe
+- \[ ] Unity Spiel machen
