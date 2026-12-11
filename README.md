@@ -7,7 +7,7 @@ Name: Jeremy Schaffner
 
 ### Noten
 
-<!--
+
 Wo stehen Sie mit Ihren Noten? In welchen Modulen waren Sie besonders stark;
 in welchen sind die ungenügend? Welche davon sind besonders wichtig?
 
@@ -15,14 +15,14 @@ Ich hatte bisher nur eine 5.7, ich denke ich bin nicht schlecht dabei.
 
 ### Veränderungen
 
-<!--
+
 Was möchten Sie generell im Vergleich zur letzten Lernperiode anpassen?
 
 Fokusierter arbeiten und meine Zeit besser einplannen
 
 ### Projekte / neue Technologien
 
-<!--
+
 Was für Projekte/neue Technologien möchten Sie gerne in dieser Lernperiode lernen?
 Verlinken Sie zu den GitHub Repos Ihrer Projekte.
 (Können Sie später nach und nach einfügen.)
@@ -31,14 +31,12 @@ Ich möchte lernen GUI's zu benutzen oder einfach mehr vissuel dinge tuen
 
 ### Generelle Ziele
 
-<!--
 Was haben Sie für klare und messbare Ziele in dieser Lernperiode?
 
 Modul 320 fertigstellen sowie lernen eine GUI zu erstellen
 
 ## Tagesplanungen
 
-<!--
 Planen Sie die Lernperiode. Dazu planen Sie Arbeitspakete (jeweils für den
 kommenden Arbeitstag) und erstellen am Ende jedes Tages eine kurze Reflexion.
 
@@ -48,7 +46,6 @@ absence, absent, Absenz, abwesend, krank, Krankheit.
 
 ### Planung 23.10.2026
 
-<!--
 Planen Sie 3 bis 5 \*\*klar messbare\*\* Arbeitspakete.
 Umfang: ca. 30 - 60 Minuten je Arbeitspaket
 Markieren Sie beendete Arbeitspakete mit einem x.
@@ -65,7 +62,7 @@ Beispiele:
 
 #### Tagesreflexion
 
-<!--
+
 Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
 und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
 Nicht wiederholen, was die Checkboxen schon aussagen.
@@ -75,12 +72,11 @@ Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 
 
 
-<!--
+
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 
 ## Lernperiode Reflexion
 
-<!--
 Am Ende der Lernperiode schreiben Sie eine Reflexion über die gesamte Lernperiode.
 Mögliche Themen: Wie gut passt Ihr Endresultat zu dem, was Sie sich vorgenommen
 hatten? Unterm Strich, was ist Ihr grösstes Lernresultat? Was nehmen Sie für die
@@ -124,3 +120,13 @@ Tagesreflexion 27.11.2026
 Ich konnte ein wenig am modul arbeiten, das projekt fertig abschliessen und auch die Dokuemnation fertigstellen. 
 Unity hat am anfang auch gut funktioniert, jedoch nachdem ich es neu gestarted habe haben sich die Files korupiert und ich konnte das projekt neu starten.
 
+
+Lernperioden Planung 04.11.2026
+[X] Game Maker Installiert
+[X] Modul 162 Teil 2 abgeschlossen
+[X] Modul 117 Teil 1 Abgeschlossen
+[X] Bug Testing Sunvale (für tadeasch)
+[] Unity Spiel character, laufen, hp
+
+Tagesreflexion 27.11.2026
+Heute konnte ich recht viel an meinen Modulen weiterarbeiten, auserdem habe ich einen Bug und mehrere Texture/Animations glitche in Tadeasch seinem Sunvale gefunden (Z.B Schwimm Animation 1 Meter über dem Wasser, oder das man sich durch Wände teleportieren kann. Leider hatte ich keine Zeit mehr an dem Unity Spiel zu arbeiten.
